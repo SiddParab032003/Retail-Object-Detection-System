@@ -1,0 +1,23 @@
+__pycache__/
+
+runs/
+
+*.pyc
+
+*.mp4
+
+*.zip
+
+Retail Product Detection.v1i.yolov8/
+
+custom_dataset/
+
+dataset/
+
+venv/
+
+*.json
+
+yolov8n.pt
+
+*.cache
